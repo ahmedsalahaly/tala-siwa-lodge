@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-salt font-body text-palm text-lg leading-relaxed antialiased; }
+  :focus-visible { @apply outline outline-2 outline-offset-2 outline-lake; }
+  input, select { @apply w-full rounded-lg border border-line bg-white px-3 py-2.5 text-base; }
+  label { @apply block text-base font-medium; }
+}
